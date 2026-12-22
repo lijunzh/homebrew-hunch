@@ -7,20 +7,20 @@ class Hunch < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/lijunzh/hunch/releases/download/v2.2.0/hunch-aarch64-apple-darwin.tar.gz"
-      sha256 "c73c434fced1eb199604d2a06c54b11d11f43bbd7c184c1c33fbd55562673e29"
+      sha256 "712de1cafddabc0c7b59a13e4b580c0c012be92323b6d27e11a2318577006d59"
     else
       url "https://github.com/lijunzh/hunch/releases/download/v2.2.0/hunch-x86_64-apple-darwin.tar.gz"
-      sha256 "fcda7d14bc90e144a654ba088c9b56faf21ff324210d946048b8a4f303328759"
+      sha256 "0292cf6154ba36c44c7ad8cab16605bb731170ad779c3e254e9ede432b29dc4b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/lijunzh/hunch/releases/download/v2.2.0/hunch-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "307715633c66ac6b09b12c6537188ff678150093875d87ec1fd6a791676b6be6"
+      sha256 "e441e3f13fe3ad5d77202cdc14958ebf133633696c936b3fd4a16f804d4732e6"
     else
       url "https://github.com/lijunzh/hunch/releases/download/v2.2.0/hunch-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6663a14ea57dfbfc6f56ce945fd68f1269e87d38d3f960319b5f4c29d666690f"
+      sha256 "47db400713128538901944e9ed6fe2c28cb096b96223c66f312facb31b55708d"
     end
   end
 
