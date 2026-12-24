@@ -1,26 +1,26 @@
 class Hunch < Formula
   desc "Fast, offline media filename parser — extract metadata from messy filenames"
   homepage "https://github.com/lijunzh/hunch"
-  version "2.10.1"
+  version "2.11.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lijunzh/hunch/releases/download/v2.10.1/hunch-aarch64-apple-darwin.tar.gz"
-      sha256 "d93f36b482bc4f78078dea8c297af98f161d7df75ef5102700eb6f0a1fa7e265"
+      url "https://github.com/lijunzh/hunch/releases/download/v2.11.0/hunch-aarch64-apple-darwin.tar.gz"
+      sha256 "a4e384648ecef4027d28ed88f5c3afd1a58531825be514d145e3c41f37255052"
     else
-      url "https://github.com/lijunzh/hunch/releases/download/v2.10.1/hunch-x86_64-apple-darwin.tar.gz"
-      sha256 "c2fa35fd79db2d75051255da9ee1e347585cd5c567f6b5bc87536424bbe219b5"
+      url "https://github.com/lijunzh/hunch/releases/download/v2.11.0/hunch-x86_64-apple-darwin.tar.gz"
+      sha256 "c25312aed4cef23a6d46b6e7529b49e5956a5a2699f5dba3e64fea78546e1aeb"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lijunzh/hunch/releases/download/v2.10.1/hunch-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f026740a0126d4c193dba2a099b185b4233434167375296263fc81848dfbf9ec"
+      url "https://github.com/lijunzh/hunch/releases/download/v2.11.0/hunch-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d365880b401a3bff5be7f4ed83c85d6206fda350df3fd9ff23f34275fb4c9779"
     else
-      url "https://github.com/lijunzh/hunch/releases/download/v2.10.1/hunch-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "803bad724033d4a6629fa6138f3687b127ceadee4a5f8fbdf0d4cf15e8f9cbfb"
+      url "https://github.com/lijunzh/hunch/releases/download/v2.11.0/hunch-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "728949c1d8dd7d608bd7e3c7dc6f40a649a379377f6c9fed0de6dd209dfa43a8"
     end
   end
 
